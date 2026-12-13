@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitWith Ali | Online Fitness Coaching for Busy Professionals</title>
+  <meta name="description" content="Personal workout and meal plans that fit your 9-to-5. Book a free 15-minute call with coach Ali.">
+
+  <meta property="og:title" content="FitWith Ali | Online Fitness Coaching for Busy Professionals">
+  <meta property="og:description" content="Personal workout and meal plans that fit your 9-to-5. Book a free 15-minute call with coach Ali.">
+  <meta property="og:image" content="https://fitwith-ali.vercel.app/images/og-image.jpg">
+  <meta property="og:url" content="https://fitwith-ali.vercel.app/">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Sora:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M8 2v3"/><path d="M16 2v3"/><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="m9 15 2 2 4-4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol>
+    <symbol id="i-trending" viewBox="0 0 24 24"><path d="M16 7h6v6"/><path d="m22 7-8.5 8.5-5-5L2 17"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path d="M16 3a5 5 0 0 0 5 5"/><path d="M16 3v12a5 5 0 1 1-5-5"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a class="logo" href="#top" aria-label="FitWith Ali, back to top">FitWith <span>Ali</span></a>
+
+      <nav class="nav__menu" id="nav-menu" aria-label="Main">
+        <ul class="nav__links">
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+        <a class="btn btn--primary nav__menu-cta" href="#contact">Book a Free Call</a>
+      </nav>
+
+      <a class="btn btn--primary btn--sm nav__cta" href="#contact">Book a Free Call</a>
+
+      <button class="nav__toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Open menu">
+        <svg class="icon icon--open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="icon icon--close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section--ink" id="top">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow">ONLINE COACHING FOR BUSY PROFESSIONALS</p>
+          <h1 class="hero__title">Get fit in 45 minutes a day. No gym required.</h1>
+          <p class="hero__sub">Personal training plans, simple meal guides and weekly check-ins that fit around your 9-to-5. Built for people who have tried before and want results that last this time.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary btn--lg" href="#contact">Book a Free Call</a>
+            <a class="text-link" href="#programs">See programs <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="hero__trust"><span class="stars" aria-hidden="true">★★★★★</span> 4.9 from 200+ client reviews</p>
+        </div>
+        <div class="hero__media">
+          <img
+            src="images/hero-ali-800.webp"
+            srcset="images/hero-ali-800.webp 800w, images/hero-ali-1600.webp 1600w"
+            sizes="(min-width: 1024px) 45vw, 100vw"
+            width="800" height="1000"
+            alt="Coach Ali smiling with dumbbells in a home gym"
+            fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="trust section--ink" aria-label="FitWith Ali in numbers">
+      <div class="container">
+        <ul class="trust__list">
+          <li class="trust__item"><span class="trust__num" data-count="500" data-suffix="+">500+</span><span class="trust__label">clients coached</span></li>
+          <li class="trust__item"><span class="trust__num" data-count="8" data-suffix=" years">8 years</span><span class="trust__label">coaching experience</span></li>
+          <li class="trust__item"><span class="trust__num" data-count="12" data-suffix=" kg">12 kg</span><span class="trust__label">average fat loss in 16 weeks</span></li>
+          <li class="trust__item"><span class="trust__num" data-count="4.9" data-decimals="1" data-suffix="/5">4.9/5</span><span class="trust__label">average client rating</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about section section--chalk" id="about" aria-labelledby="about-title">
+      <div class="container about__grid">
+        <div class="about__media reveal">
+          <img src="images/about-ali-800.webp" width="800" height="1000" loading="lazy" alt="Portrait of coach Ali with his arms crossed, smiling in a bright room">
+          <div class="float-card" aria-hidden="true"><strong>-22 kg</strong> in 1 year</div>
+        </div>
+        <div class="about__text reveal">
+          <h2 class="section-title" id="about-title">Hi, I'm Ali. I was where you are.</h2>
+          <p>Six years ago I worked 10-hour days, ate at my desk and weighed 96 kg. I didn't need a fancy gym. I needed a plan that fit my life. I lost 22 kg, became a certified coach, and since 2018 I've helped over 500 busy people do the same.</p>
+          <ul class="ticks">
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Certified Personal Trainer (NASM)</li>
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Precision Nutrition Level 1</li>
+            <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Featured coach, 2024 Online Fitness Awards</li>
+          </ul>
+          <a class="btn btn--primary" href="#contact">Book a Free Call</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs section section--chalk" id="programs" aria-labelledby="programs-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="programs-title">Pick the plan that fits your life</h2>
+          <p class="section-sub">Every plan includes a free 15-minute call first. No contracts. Cancel anytime.</p>
+        </header>
+
+        <div class="card-grid plans">
+          <article class="plan reveal">
+            <h3 class="plan__name">Starter</h3>
+            <p class="plan__price"><span>$49</span>/month</p>
+            <p class="plan__for">For people who want structure on their own</p>
+            <ul class="ticks ticks--sm">
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Custom workout plan</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Video exercise library</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Monthly plan update</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#contact">Book a Free Call</a>
+          </article>
+
+          <article class="plan plan--popular reveal">
+            <p class="badge">Most popular</p>
+            <h3 class="plan__name">Transform</h3>
+            <p class="plan__price"><span>$99</span>/month</p>
+            <p class="plan__for">For people who want real change in 12 to 16 weeks</p>
+            <ul class="ticks ticks--sm">
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Everything in Starter</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Custom meal guide</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Weekly check-in</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>WhatsApp support</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#contact">Book a Free Call</a>
+          </article>
+
+          <article class="plan reveal">
+            <h3 class="plan__name">1-on-1 Elite</h3>
+            <p class="plan__price"><span>$199</span>/month</p>
+            <p class="plan__for">For people who want maximum support</p>
+            <ul class="ticks ticks--sm">
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Everything in Transform</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>2 live video sessions a week</li>
+              <li><span class="tick"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Daily messages</li>
+            </ul>
+            <a class="btn btn--primary btn--block" href="#contact">Book a Free Call</a>
+          </article>
+        </div>
+
+        <p class="guarantee"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg>14-day money-back guarantee on every plan.</p>
+      </div>
+    </section>
+
+    <section class="results section section--ink" id="results" aria-labelledby="results-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="results-title">Real people. Real results.</h2>
+        </header>
+
+        <div class="card-grid">
+          <article class="result reveal">
+            <div class="compare" data-compare>
+              <img class="compare__img" src="images/result-usman-before.webp" width="800" height="1000" loading="lazy" alt="Usman before the program">
+              <div class="compare__after">
+                <img class="compare__img" src="images/result-usman-after.webp" width="800" height="1000" loading="lazy" alt="Usman after 16 weeks">
+              </div>
+              <span class="tag tag--before" aria-hidden="true">Before</span>
+              <span class="tag tag--after" aria-hidden="true">After</span>
+              <span class="compare__handle" aria-hidden="true"></span>
+              <label class="visually-hidden" for="compare-usman">Drag to compare Usman before and after</label>
+              <input class="compare__range" id="compare-usman" type="range" min="0" max="100" value="50">
+            </div>
+            <div class="result__body">
+              <h3 class="result__name">Usman, 34, software engineer</h3>
+              <p class="result__stat">Lost 14 kg <span>· 16 weeks</span></p>
+              <blockquote class="result__quote">"I finally stopped starting over every Monday."</blockquote>
+            </div>
+          </article>
+
+          <article class="result reveal">
+            <div class="pair">
+              <figure><img src="images/result-sara-before.webp" width="800" height="1000" loading="lazy" alt="Sara before the program"><figcaption class="tag tag--before">Before</figcaption></figure>
+              <figure><img src="images/result-sara-after.webp" width="800" height="1000" loading="lazy" alt="Sara after 12 weeks"><figcaption class="tag tag--after">After</figcaption></figure>
+            </div>
+            <div class="result__body">
+              <h3 class="result__name">Sara, 29, bank officer</h3>
+              <p class="result__stat">Lost 9 kg, first push-up ever <span>· 12 weeks</span></p>
+              <blockquote class="result__quote">"Workouts I could do at home before office."</blockquote>
+            </div>
+          </article>
+
+          <article class="result reveal">
+            <div class="pair">
+              <figure><img src="images/result-hamza-before.webp" width="800" height="1000" loading="lazy" alt="Hamza before the program"><figcaption class="tag tag--before">Before</figcaption></figure>
+              <figure><img src="images/result-hamza-after.webp" width="800" height="1000" loading="lazy" alt="Hamza after 24 weeks"><figcaption class="tag tag--after">After</figcaption></figure>
+            </div>
+            <div class="result__body">
+              <h3 class="result__name">Hamza, 41, business owner</h3>
+              <p class="result__stat">Lost 18 kg, blood pressure normal <span>· 24 weeks</span></p>
+              <blockquote class="result__quote">"My doctor asked what I changed."</blockquote>
+            </div>
+          </article>
+        </div>
+
+        <p class="note">Results vary. These clients followed the Transform plan.</p>
+      </div>
+    </section>
+
+    <section class="steps-section section section--chalk" id="how-it-works" aria-labelledby="steps-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="steps-title">Start in 3 simple steps</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">1</span>
+            <div>
+              <h3 class="step__title">Book your free call.</h3>
+              <p>15 minutes, no pressure. We talk about your goals and your schedule.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">2</span>
+            <div>
+              <h3 class="step__title">Get your custom plan.</h3>
+              <p>Workouts and meals built around your life, ready within 48 hours.</p>
+            </div>
+          </li>
+          <li class="step reveal">
+            <span class="step__num" aria-hidden="true">3</span>
+            <div>
+              <h3 class="step__title">Train, check in, improve.</h3>
+              <p>Weekly check-ins keep you on track until you hit your goal.</p>
+            </div>
+          </li>
+        </ol>
+        <div class="center"><a class="btn btn--primary" href="#contact">Book a Free Call</a></div>
+      </div>
+    </section>
+
+    <section class="reviews section section--ink" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="reviews-title">What clients say</h2>
+        </header>
+        <div class="card-grid">
+          <figure class="review reveal">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"I travel for work every week. Ali's plans work in hotel rooms. Down 11 kg and I feel 25 again."</blockquote>
+            <figcaption class="review__who">
+              <img src="images/client-bilal.webp" width="160" height="160" loading="lazy" alt="Bilal K.">
+              <span><strong>Bilal K.</strong>Sales manager</span>
+            </figcaption>
+          </figure>
+          <figure class="review reveal">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"I was scared of gyms. Ali made everything simple and never judged me. Best money I've spent."</blockquote>
+            <figcaption class="review__who">
+              <img src="images/client-ayesha.webp" width="160" height="160" loading="lazy" alt="Ayesha M.">
+              <span><strong>Ayesha M.</strong>Teacher</span>
+            </figcaption>
+          </figure>
+          <figure class="review reveal">
+            <p class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+            <blockquote>"The weekly check-ins are the secret. Someone actually notices when you slack off."</blockquote>
+            <figcaption class="review__who">
+              <img src="images/client-daniel.webp" width="160" height="160" loading="lazy" alt="Daniel R.">
+              <span><strong>Daniel R.</strong>Product designer</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section section--chalk" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__inner">
+        <header class="section-head reveal">
+          <h2 class="section-title" id="faq-title">Questions? Answered.</h2>
+        </header>
+        <div class="accordion reveal">
+          <details>
+            <summary>I've never worked out. Is this for me?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>Yes. Most clients start as beginners. Your plan starts at your level and grows with you.</p>
+          </details>
+          <details>
+            <summary>Do I need a gym or equipment?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>No. Every plan has a home version with bodyweight or a pair of dumbbells.</p>
+          </details>
+          <details>
+            <summary>How much time do I need?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>30 to 45 minutes, 4 days a week.</p>
+          </details>
+          <details>
+            <summary>Do I have to follow a strict diet?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>No. You get a flexible meal guide with foods you already eat.</p>
+          </details>
+          <details>
+            <summary>What happens on the free call?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>We talk about your goal and routine, and I recommend the right plan. No pressure to buy.</p>
+          </details>
+          <details>
+            <summary>What if it doesn't work for me?<svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <p>Every plan has a 14-day money-back guarantee.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section section--ink" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__grid">
+        <div class="contact__intro reveal">
+          <h2 class="section-title" id="contact-title">Book your free 15-minute call</h2>
+          <p class="contact__lead">Tell me a little about you. I reply within 24 hours to pick a time.</p>
+          <ul class="promises">
+            <li><span class="promise__icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span>15 minutes, no pressure to buy</li>
+            <li><span class="promise__icon"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg></span>A personal reply within 24 hours</li>
+            <li><span class="promise__icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span>14-day money-back guarantee on every plan</li>
+          </ul>
+        </div>
+
+        <div class="form-card reveal">
+          <form id="booking-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
+            <div class="field">
+              <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="field__error" id="name-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="email-error">
+              <p class="field__error" id="email-error" aria-live="polite"></p>
+            </div>
+            <div class="field">
+              <label for="whatsapp">WhatsApp number <span class="optional">(optional)</span></label>
+              <input id="whatsapp" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" aria-describedby="whatsapp-error">
+              <p class="field__error" id="whatsapp-error" aria-live="polite"></p>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="goal">Main goal</label>
+                <select id="goal" name="goal">
+                  <option>Lose fat</option>
+                  <option>Build muscle</option>
+                  <option>Get healthier</option>
+                  <option>Not sure yet</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="time">Preferred time</label>
+                <select id="time" name="preferred_time">
+                  <option>Morning</option>
+                  <option>Afternoon</option>
+                  <option>Evening</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="message">Message <span class="optional">(optional)</span></label>
+              <textarea id="message" name="message" rows="4"></textarea>
+            </div>
+            <input type="text" name="_gotcha" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <button class="btn btn--primary btn--lg btn--submit" type="submit">Book My Free Call</button>
+            <p class="form-status" id="form-status" role="alert"></p>
+            <p class="privacy"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg>No spam. Your details stay private.</p>
+          </form>
+          <div class="thanks" id="thanks" tabindex="-1" hidden>
+            <span class="thanks__icon"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>
+            <p class="thanks__text" id="thanks-text">Thanks! I'll message you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section--ink">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="logo" href="#top">FitWith <span>Ali</span></a>
+        <p>Online coaching for busy professionals.</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul class="footer__links">
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#results">Results</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Book a Call</a></li>
+        </ul>
+      </nav>
+      <ul class="socials">
+        <li><a href="#" aria-label="FitWith Ali on Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
+        <li><a href="#" aria-label="FitWith Ali on YouTube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></a></li>
+        <li><a href="#" aria-label="FitWith Ali on TikTok"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 FitWith Ali. Portfolio project designed and built by <a href="https://github.com/Sameer-Narejo">Sameer Narejo</a>.</p>
+      <p>FitWith Ali is a fictional brand. All people, results and reviews are demo content.</p>
+    </div>
+  </footer>
+
+  <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
+    <a class="btn btn--primary btn--block" href="#contact" tabindex="-1">Book a Free Call</a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
